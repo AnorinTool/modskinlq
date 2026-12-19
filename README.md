@@ -1,25 +1,8 @@
 # modskinlq
 
-Tool Mod Skin LQ Python New 2026 By An Orin V1.5
+Copyright: An Orin
 
-Tính Năng
-- Mod Ngoại Hình (✅)
-- Hiệu Ứng Chiêu (✅)
-- Hiệu Ứng Biến Về (✅)
-- Âm Thanh Skin (✅)
-- icon Ảnh Bìa (❌)
-- Video Nền xuất hiện (❌)
-- Cấp Bậc Skin (S-SS-SSS) (❌)
+Tiếng Việt: Công Cụ Tool Python Tạo Skin Vị Tướng Trong Tựa Liên Quân Mobile Hoàn Toàn Miễn Phí Dựa Trên Data Game Trò Chơi Sử Dụng Hoàn Toàn An Toàn Không Ảnh Hưởng Gì Đến Tài Khoản Của Bạn Nên Cứ Tha Hồ Mà Dùng Nhé Xin Cảm Ơn....!
 
-Hoàn Thành (4/7) Tổng Tool Có Làm Được
 
-Tham Khảo Đường Dẫn
-
-- icon Ảnh Bìa
-/storage/emulated/0/Android/data/com.garena.game.kgvn/files/Resources/1.64.1/Databin/Client/Actor/heroSkin.bytes
-
-- Cấp Bậc Skin (S-SS-SSS)
-/storage/emulated/0/Android/data/com.garena.game.kgvn/files/Resources/1.64.1/Databin/Client/Shop/HeroSkinShop.bytes
-
-- Video Nền xuất hiện
-(Không Rõ)
+English: This Python tool creates character skins for Arena of Valor completely free of charge, based on game data. It's completely safe to use and won't affect your account, so feel free to use it! Thank you...!
